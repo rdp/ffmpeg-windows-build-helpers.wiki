@@ -1,0 +1,1 @@
+Welcome to the ffmpeg-windows-build-helpers wiki!
