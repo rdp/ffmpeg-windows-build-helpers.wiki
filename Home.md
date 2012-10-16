@@ -9,3 +9,10 @@ NB that you can get smaller final binaries by removing some of the "--enable-XXX
 Also note that you can compile 64 bit windows ffmpeg.exe even from a 32 bit Linux VM, thanks to the magic of cross compilers.
 
 Ping me if you have any feature requests.
+
+## Faster installation
+
+You can also install it faster by downloading a (32 bit Ubuntu zipped version) from https://sourceforge.net/projects/ffmpegwindowsbi/files and unzip it to /tmp.
+Voila, the compilers are already built, now do a git update, then run the ./cross_compiler script.
+
+Enjoy
