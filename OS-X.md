@@ -1,8 +1,7 @@
-I run into several problems on Mac OSX, which I fixed and finally it was able to build ffmpeg directly using this script.
+I run into several problems on Mac OSX, which I fixed and finally it was able to build ffmpeg directly using this script, with the following caveats.
 
 The problems, as far as I remember them:
-
-    You will need Mac Ports ready setup
+You will need Mac Ports already setup.  Also install wget from it.
 
     tar does not support xz, even the tar from Mac Ports wont do it, as far as i remember.
 
@@ -10,8 +9,8 @@ You will probably have to bootstrap from sources:
 curl http://tukaani.org/xz/xz-5.1.2alpha.tar.gz
 curl http://ftp.gnu.org/gnu/tar/tar-1.26.tar.gz
 
-3. sed behaves strange on Mac OSX. No idea why, but it doesnt do the job. This probably
-leeas to problems with zlib and openjpeg.
+3. sed behaves strange on Mac OSX. No idea why, but it doesn't do the job. This probably
+leads to problems building zlib and openjpeg.
 
 You will probably have to bootstrap from sources:
 curl ftp://ftp.gnu.org/gnu/sed/sed-4.2.1.tar.gz
