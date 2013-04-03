@@ -3,7 +3,7 @@ I run into several problems on Mac OSX, which I fixed and finally it was able to
 The problems, as far as I remember them:
 You will need Mac Ports already setup.  Also install wget from it.
 
-    tar does not support xz, even the tar from Mac Ports wont do it, as far as i remember.
+built in tar does not support xz, even the tar from Mac Ports wont do it, as far as i remember.
 
 You will probably have to bootstrap from sources:
 curl http://tukaani.org/xz/xz-5.1.2alpha.tar.gz
