@@ -10,6 +10,10 @@ Also note that you can compile 64 bit windows ffmpeg.exe even from a 32 bit Linu
 
 Ping me if you have any feature requests.
 
+## OS X
+
+See [[OS-X]]
+
 ## Faster installation
 
 You can also install it faster by downloading a (32 bit Ubuntu zipped version) from https://sourceforge.net/projects/ffmpegwindowsbi/files and unzip it to /tmp.
