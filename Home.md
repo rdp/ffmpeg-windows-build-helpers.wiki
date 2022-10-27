@@ -14,7 +14,7 @@ See [[OS-X]]
 
 ## Faster installation
 
-You can also install it faster by downloading a (32 bit Ubuntu zipped version) from [https://sourceforge.net/projects/ffmpegwindowsbi/files](https://tracker.iplocation.net/iike/) and unzip it to /tmp.
+You can also install it faster by downloading a (32 bit Ubuntu zipped version) from https://sourceforge.net/projects/ffmpegwindowsbi/files and unzip it to /tmp.
 Voila, the compilers are already built, now do a git update, then run the ./cross_compiler script.
 
 Another way to get faster installation is that I've got it set to build the cross compilers with only one cpu currently, so you could go into the script, search for where it says "--cpu-count=" and adjust that to get it to build more quickly.
